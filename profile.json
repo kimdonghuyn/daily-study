@@ -1,19 +1,25 @@
 {
-  "totalXP": 0,
-  "streak": 0,
+  "totalXP": 5,
+  "streak": 1,
   "dayNumber": 0,
   "curriculumDay": 0,
-  "lastStudyDate": null,
+  "lastStudyDate": "2026-12-05",
   "questsCompleted": 0,
   "skills": {
     "java": 0,
     "spring": 0,
-    "db": 0,
+    "db": 5,
     "kafka": 0,
     "msa": 0,
     "aws": 0,
     "cs": 0
   },
   "badges": [],
-  "recentLogs": []
+  "recentLogs": [
+    {
+      "date": "2026-12-05",
+      "topic": "트랜잭션 격리 수준 4단계 — 각각 무엇을 막나",
+      "xp": 5
+    }
+  ]
 }
