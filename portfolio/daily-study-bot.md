@@ -1,6 +1,6 @@
 # Daily Study Bot — 포트폴리오
 
-> 마지막 업데이트: 2026-08-17 | 누적 학습일: 4일 | 현재 레벨: Lv.4 (544 XP)
+> 마지막 업데이트: 2026-12-05 | 누적 학습일: 0일 | 현재 레벨: Lv.1 (5 XP)
 
 백엔드 개발자 취업 준비를 위한 **자동 학습 Slack 봇**.
 매일 AI가 오늘의 유형(개념/문제/면접 순환)에 맞는 질문 1개를 생성·발송하고, 답변의 정확도를 0~100점으로 채점해 XP를 부여합니다.
@@ -21,11 +21,11 @@
 
 ```
 [저녁] Slack: "!학습 오늘 Spring AOP 공부했어"
-  └─ Claude API: 토픽 자동 매핑 → 내일 아침 토픽 Redis 저장
+  └─ Claude API: 토픽 자동 매핑 → 내일 아침 토픽을 bot-state 브랜치에 저장
 
 [08:00 KST] GitHub Actions
   └─ profile.json에서 dayNumber 조회 → 사이클 계산 (117일 1사이클)
-  └─ Redis에서 사용자 지정 토픽 확인 (없으면 로드맵 순서)
+  └─ bot-state 브랜치에서 사용자 지정 토픽 확인 (없으면 로드맵 순서)
   └─ Claude API: 오늘 유형(개념/문제/면접 순환) 질문 1개 생성
   └─ Slack: 토픽 헤더 + 질문 메시지 발송
 
@@ -33,7 +33,7 @@
   └─ Vercel Edge Function: Slack 서명 검증 (Web Crypto API)
   └─ Claude API: 0~100점 채점 + 피드백 생성 (JSON 구조화 응답)
   └─ Slack: 스레드에 피드백 + 점수 표시
-  └─ Redis: 점수·피드백 저장
+  └─ bot-state 브랜치: 점수·피드백 저장
 
 [13:00 KST] GitHub Actions
   └─ Claude API: 오늘 질문 모범 답안 생성
@@ -105,7 +105,7 @@ return { score: Number(parsed.score), feedback: String(parsed.feedback) };
 | AI | Claude API (claude-haiku-4-5) | 피드백 정확도 + 비용 균형 |
 | Hosting | Vercel Edge Functions | raw body 접근 + 저지연 |
 | Scheduler | GitHub Actions cron | 별도 서버 불필요 |
-| Storage | Upstash Redis (REST) | Edge Runtime에서 HTTP로 접근 가능 |
+| Storage | GitHub 저장소의 bot-state 브랜치 (날짜별 JSON) | 외부 DB 없이 Actions·Edge 양쪽에서 HTTP로 접근 |
 | Messaging | Slack Web API + Events API | |
 
 ---
@@ -114,11 +114,11 @@ return { score: Number(parsed.score), feedback: String(parsed.feedback) };
 
 | 항목 | 값 |
 |------|-----|
-| 누적 학습일 | 4일 |
-| 현재 레벨 | Lv.4 |
-| 총 XP | 544 |
-| 연속 학습 | 63일 |
-| 완료 퀘스트 | 8개 |
-| 획득 뱃지 | 🔥 첫 불꽃 · 📅 3일 연속 · 💪 일주일 전사 · 🚀 취준생의 각오 · ☕ Java 견습생 · 🗓️ 한 달의 습관 · 💎 꾸준함의 증거 |
+| 누적 학습일 | 0일 |
+| 현재 레벨 | Lv.1 |
+| 총 XP | 5 |
+| 연속 학습 | 1일 |
+| 완료 퀘스트 | 0개 |
+| 획득 뱃지 | 없음 |
 
 > 이 문서는 [daily-study-bot](https://github.com/kimdonghuyn/daily-study-bot)이 매일 13:00 KST에 자동으로 업데이트합니다.
