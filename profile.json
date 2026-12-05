@@ -1,62 +1,19 @@
 {
-  "totalXP": 544,
-  "streak": 63,
-  "dayNumber": 4,
-  "lastStudyDate": "2026-08-17",
-  "questsCompleted": 8,
+  "totalXP": 0,
+  "streak": 0,
+  "dayNumber": 0,
+  "curriculumDay": 0,
+  "lastStudyDate": null,
+  "questsCompleted": 0,
   "skills": {
-    "java": 393,
-    "spring": 11,
+    "java": 0,
+    "spring": 0,
     "db": 0,
     "kafka": 0,
     "msa": 0,
     "aws": 0,
     "cs": 0
   },
-  "badges": [
-    "🔥 첫 불꽃",
-    "📅 3일 연속",
-    "💪 일주일 전사",
-    "🚀 취준생의 각오",
-    "☕ Java 견습생",
-    "🗓️ 한 달의 습관",
-    "💎 꾸준함의 증거"
-  ],
-  "recentLogs": [
-    {
-      "date": "2026-08-17",
-      "topic": "상속과 다형성",
-      "xp": 5
-    },
-    {
-      "date": "2026-08-16",
-      "topic": "상속과 다형성",
-      "xp": 5
-    },
-    {
-      "date": "2026-08-15",
-      "topic": "상속과 다형성",
-      "xp": 5
-    },
-    {
-      "date": "2026-08-14",
-      "topic": "상속과 다형성",
-      "xp": 5
-    },
-    {
-      "date": "2026-08-13",
-      "topic": "상속과 다형성",
-      "xp": 5
-    },
-    {
-      "date": "2026-08-12",
-      "topic": "상속과 다형성",
-      "xp": 5
-    },
-    {
-      "date": "2026-08-11",
-      "topic": "상속과 다형성",
-      "xp": 5
-    }
-  ]
+  "badges": [],
+  "recentLogs": []
 }
