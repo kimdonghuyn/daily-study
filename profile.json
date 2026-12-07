@@ -1,21 +1,28 @@
 {
-  "totalXP": 10,
-  "streak": 2,
+  "totalXP": 25,
+  "streak": 3,
   "dayNumber": 0,
   "curriculumDay": 0,
-  "lastStudyDate": "2026-12-06",
+  "lastStudyDate": "2026-12-07",
   "questsCompleted": 0,
   "skills": {
     "java": 0,
     "spring": 0,
-    "db": 10,
+    "db": 15,
     "kafka": 0,
     "msa": 0,
     "aws": 0,
     "cs": 0
   },
-  "badges": [],
+  "badges": [
+    "📅 3일 연속"
+  ],
   "recentLogs": [
+    {
+      "date": "2026-12-07",
+      "topic": "트랜잭션 격리 수준 4단계 — 각각 무엇을 막나",
+      "xp": 15
+    },
     {
       "date": "2026-12-06",
       "topic": "트랜잭션 격리 수준 4단계 — 각각 무엇을 막나",
